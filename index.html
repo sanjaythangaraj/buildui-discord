@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discord UI</title>
+    <link rel="stylesheet" href="css/output.css">
+</head>
+
+<body>
+    <div class="flex text-white h-screen">
+        <div
+            class="[&::-webkit-scrollbar]:w-1 hover:[&::-webkit-scrollbar-thumb]:bg-black [&::-webkit-scrollbar-thumb]:rounded-xs bg-gray-800 p-3 space-y-2 overflow-y-scroll scroll-smooth">
+            <script>
+                (function () {
+                    for (let i = 0; i < 40; i++) {
+                        document.write(`<div class="bg-white text-gray-800 w-12 h-12 flex items-center justify-center rounded-full">${i}</div>`);
+                    }
+                })();
+            </script>
+        </div>
+        <div class="bg-gray-700 w-60 flex flex-col">
+            <div class="px-3 h-12 shadow-md flex items-center">Tailwind CSS</div>
+            <div
+                class="[&::-webkit-scrollbar]:w-1 hover:[&::-webkit-scrollbar-thumb]:bg-black [&::-webkit-scrollbar-thumb]:rounded-xs bg-gray-800 flex-1 p-3 space-y-2 overflow-y-scroll scroll-smooth">
+                <script>
+                    (function () {
+                        for (let i = 0; i < 40; i++) {
+                            document.write(`<p">channel ${i}</p>`);
+                        }
+                    })();
+                </script>
+            </div>
+
+        </div>
+        <div class="bg-gray-600 flex-1 flex flex-col">
+            <div class="px-3 h-12 shadow-md flex items-center">general</div>
+            <div
+                class="[&::-webkit-scrollbar]:w-1 hover:[&::-webkit-scrollbar-thumb]:bg-black [&::-webkit-scrollbar-thumb]:rounded-xs bg-gray-800 flex-1 p-3 space-y-2 overflow-y-scroll scroll-smooth">
+                <script>
+                    (function () {
+                        for (let i = 0; i < 40; i++) {
+
+                            document.write(`<p>Message ${i}. 
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                                Ab ipsam pariatur atque dolorum nulla facere beatae rerum 
+                                quaerat vel aliquam. Neque, eveniet deleniti magni 
+                                unde maiores esse dolore expedita voluptates?
+                            </p>`);
+                        }
+                    })();
+                </script>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
